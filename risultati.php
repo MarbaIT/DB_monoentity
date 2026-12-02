@@ -83,20 +83,13 @@
     <?php include 'scr/header.php'; ?>
     <?PHP
       $Connessione=mysqli_connect("localhost","root","","scuola");
-      if($Connessione)
-        {
-        echo("<h3>Sei connesso al database scuola </h3>");
-        }
-      else
-        {
-        echo("<h3>Attenzione! Non sei connesso al database scuola </h3>");
-        }
-      $a=$_POST["residenza"];
+      $a=$_POST["nome"];
+      $b=$_POST["cognome"];
 
       $query="                 
-      SELECT studente.nome, studente.cognome
+      SELECT studente.nome, studente.cognome, studente.sesso, studente.data_nascita, studente.residenza, studente.telefono, studente.email, studente.codice_fiscale
       from studente
-      where studente.residenza='$a'
+      where studente.nome='$a' AND studente.cognome='$b'
       ";
 
       $Risultato=mysqli_query($Connessione,$query);
