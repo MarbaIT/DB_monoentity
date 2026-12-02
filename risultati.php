@@ -87,7 +87,7 @@
       $b=$_POST["cognome"];
 
       $query="                 
-      SELECT studente.nome, studente.cognome, studente.sesso, studente.data_nascita, studente.residenza, studente.telefono, studente.email, studente.codice_fiscale
+      SELECT studente.nome, studente.cognome, studente.sesso, studente.data_di_nascita, studente.residenza, studente.telefono, studente.email, studente.codice_fiscale
       from studente
       where studente.nome='$a' AND studente.cognome='$b'
       ";
