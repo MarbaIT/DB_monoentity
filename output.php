@@ -15,7 +15,7 @@
             padding-block: 30px;
         }
         .card{
-          background-image: url(https://uploads.onecompiler.io/42hd79mgh/1796159823122/tesserino.png);
+          background-image: url(scr/tesserino.png);
           background-size: cover;
           background-position: center;
           background-repeat: no-repeat;
@@ -86,7 +86,7 @@
       <br>
       <br>
       <div class="card">
-        <img src="https://uploads.onecompiler.io/42hd79mgh/1796161162926/default.jpg" width="150" class="imgCard">
+        <img src="scr/default.jpg" width="150" class="imgCard">
         <div class="slot1">
           <div class="fild1">Nome</div>
           <div>Gianmarco</div>
