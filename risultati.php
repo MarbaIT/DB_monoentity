@@ -81,6 +81,35 @@
 </head>
 <body>
     <?php include 'scr/header.php'; ?>
+    <?PHP
+      $Connessione=mysqli_connect("localhost","root","","scuola");
+      if($Connessione)
+        {
+        echo("<h3>Sei connesso al database scuola </h3>");
+        }
+      else
+        {
+        echo("<h3>Attenzione! Non sei connesso al database scuola </h3>");
+        }
+      $a=$_POST["residenza"];
+
+      $query="                 
+      SELECT studente.nome, studente.cognome
+      from studente
+      where studente.residenza='$a'
+      ";
+
+      $Risultato=mysqli_query($Connessione,$query);
+      if($Risultato)
+        {
+        echo("<h3>Query impostata correttamente </h3>");
+        }
+      else
+        {
+        echo("<h3>Errore di impostazione nella query</h3>");
+        }
+    ?>
+
     <main>
       Trovati 1 risultati
       <br>
