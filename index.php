@@ -10,27 +10,6 @@
             background-color: rgb(255, 255, 209);
             margin: 0px;
         }
-        header{
-            background-color: green;
-            color: white;
-            font-weight: bold;
-            height: 20px;
-            padding: 15px;
-            
-            transition: 0.3s linear;
-
-            display: flex;
-            align-items: center; 
-            justify-content: center;
-            text-align: center;
-
-            box-shadow: 0px 0px 9px 3px rgba(0, 0, 0, 1);
-        }
-        header:hover{
-            background-color: rgb(0, 117, 0);
-            box-shadow: inset 0px -9px 9px -9px rgba(0, 0, 0, 1);
-            text-decoration: underline;
-        }
         main{
             padding-inline: 60px;
             padding-block: 30px;
@@ -85,7 +64,7 @@
     </style>
 </head>
 <body>
-    <header>Ricerca cartellini studenti di un istituto scolastico</header>
+    <?php include 'scr/header.php'; ?>
     <main>
         <div class="search_box">
           <em>Ricerca tramite nominativo</em>
