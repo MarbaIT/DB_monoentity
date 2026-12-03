@@ -89,7 +89,7 @@
           <em>Ricerca tramite Codice Fiscale</em>
           <br>
           <br>
-          <form method="post" action="risultati.php">
+          <form method="post" action="ricerca2.php">
             <input type="text" placeholder="Inserisci codice fiscale" name="codice_fiscale" required>
             <input class="butFind" type="submit" value="Cerca">
           </form>
