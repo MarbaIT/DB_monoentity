@@ -76,7 +76,17 @@
             top: -165px;
             left: 190px;
         }
-
+        .ids {
+            position: relative;
+            bottom: 280px;
+            right: -50px;
+            font-size: 120px;
+            opacity: 0.3;
+            font-style: italic;
+            z-index: 1000;
+            text-align: right;
+            width: 100px;
+        }
     </style>
 </head>
 <body>
@@ -103,7 +113,8 @@
                studente.residenza,
                studente.telefono,
                studente.email,
-               studente.codice_fiscale
+               studente.codice_fiscale,
+               studente.ids
 
         FROM studente
 
@@ -186,6 +197,8 @@
                         <div class="fild1">Codice Fiscale</div>
                         <div><?php echo htmlspecialchars($studente["codice_fiscale"]); ?></div>
                     </div>
+
+                    <div class="ids"><?php echo htmlspecialchars($studente["ids"]); ?></div>
 
                 </div>
 
