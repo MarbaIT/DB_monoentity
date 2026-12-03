@@ -70,7 +70,7 @@
           <em>Ricerca tramite nominativo</em>
           <br>
           <br>
-          <form method="post" action="risultati.php">
+          <form method="post" action="ricerca1.php">
             <div>
               <label>Nome:</label>
               <br>
