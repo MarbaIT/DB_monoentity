@@ -152,9 +152,21 @@
 
         ?>
 
-                <div class="card">
+                <?php
+                    $immagineDaMostrare = "scr/default.jpg"; // Valore predefinito
 
-                    <img src="scr/default.jpg" width="150" class="imgCard">
+                    // Cerca nella cartella "scr" un file chiamato come l'ID con estensione immagine
+                    $fileTrovati = glob(__DIR__ . "/scr/" . $ids . ".{jpg,jpeg,png,webp}", GLOB_BRACE);
+
+                    if (!empty($fileTrovati)) {
+                        // Prende il primo file trovato e ricava solo il nome (es. "123.png")
+                        $immagineDaMostrare = "scr/" . basename($fileTrovati[0]);
+                    }
+                ?>
+
+                <div class="card">
+                    
+                    <img src="<?php echo htmlspecialchars($immagineDaMostrare); ?>" width="150" class="imgCard">
 
                     <div class="slot1">
                         <div class="fild1">Nome</div>
